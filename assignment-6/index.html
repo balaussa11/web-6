@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>JavaScript Practice Tasks</h1>
+
+  <section id="task1" class="card">
+    <h2>Task 1 — Variables & Operators</h2>
+    <div id="task1Output"></div>
+  </section>
+
+  <section class="card">
+    <h2>Task 2 — Change Text</h2>
+    <p id="paragraph">This is an example paragraph.</p>
+    <button id="changeTextBtn">Change Text</button>
+  </section>
+
+  <section class="card">
+    <h2>Task 3 — Change Styles</h2>
+    <div id="colorBox">Sample text inside box</div>
+    <button id="colorBtn">Change Background</button>
+    <button id="fontBtn">Increase Font</button>
+  </section>
+
+  <section class="card">
+    <h2>Task 4 — Add / Remove List Items</h2>
+    <ul id="itemList"><li>Item 1</li></ul>
+    <button id="addItemBtn">Add Item</button>
+    <button id="removeItemBtn">Remove Item</button>
+  </section>
+
+  <section class="card">
+    <h2>Task 5 — Mouse Events</h2>
+    <div id="hoverBox">Hover over me!</div>
+  </section>
+
+  <section class="card">
+    <h2>Task 6 — Keyboard Events</h2>
+    <input id="textInput" type="text" placeholder="Type something...">
+    <p>Current value: <span id="displayText"></span></p>
+  </section>
+
+  <section class="card">
+    <h2>Task 7 — Calculator</h2>
+    <input type="number" id="num1" placeholder="Number 1">
+    <input type="number" id="num2" placeholder="Number 2">
+    <div class="buttons">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">*</button>
+      <button onclick="calculate('/')">/</button>
+    </div>
+    <p>Result: <span id="calcResult"></span></p>
+  </section>
+
+  <section class="card todo">
+    <div class="left">
+      <h2>To-Do List</h2>
+      <ul id="todoList"></ul>
+      <button id="clearAll">Clear All</button>
+    </div>
+
+    <div class="right">
+      <h2>Add New Task</h2>
+      <form id="taskForm">
+        <label>Title:</label>
+        <input id="taskTitle" type="text" required>
+        <label>Description:</label>
+        <textarea id="taskDesc" rows="4" required></textarea>
+        <button type="submit">Add Task</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
